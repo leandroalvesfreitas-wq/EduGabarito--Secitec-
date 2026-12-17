@@ -1,0 +1,8 @@
+{
+  "name": " EduGabarito AI - Gestão Escolar \u0026 Correção de Cartão-Resposta",
+  "description": "Plataforma de gestão escolar para professores com correção automática de cartões-resposta via IA multimodal, diário de vistos e cálculo de boletim.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
